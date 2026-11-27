@@ -1,19 +1,23 @@
 # 🪽 Hermes
 
-> **Hermes v1.0 – The Herald**
+**An early machine-learning experiment in student academic performance.**
 
-**Knowledge enters. Insight leaves.**
+Hermes was my first attempt at building an end-to-end machine-learning application using Python, Scikit-learn, and Flask.
 
-Hermes is an end-to-end machine learning web application that predicts student academic performance using supervised learning techniques. Built with Python, scikit-learn, and Flask, the project demonstrates the complete machine learning workflow—from data exploration and model evaluation to deployment through an interactive web interface.
+I started with a vision that was larger than my experience could support. I relied heavily on AI-assisted development and expected too much from my first project. Although the final result did not meet the standard I had originally imagined, the experience taught me valuable lessons about software development, machine learning, and the responsibility of understanding the code I build.
 
-Hermes was developed as an evidence-driven machine learning project. Every major improvement is supported by experiments, cross-validation, and documented engineering decisions rather than relying on a single evaluation metric.
+Hermes represents an early stage of my journey: a project shaped by curiosity, ambition, experimentation, and the realization that using AI to build something is not the same as understanding how it works.
+
+**Status: Development concluded.**
+
+This repository is preserved as an early experiment and learning record. It is no longer under active development.
 
 ---
 
-# ✨ Features
+## ✨ Features
 
 - 📊 Exploratory Data Analysis (EDA)
-- 🤖 Multiple machine learning models
+- 🤖 Multiple machine-learning models
   - Logistic Regression
   - Decision Tree
   - Random Forest
@@ -21,51 +25,42 @@ Hermes was developed as an evidence-driven machine learning project. Every major
 - 📈 Cross-validation
 - 🌲 Feature importance analysis
 - ⚙️ Hyperparameter tuning
-- 💾 Model persistence with Joblib
+- 💾 Model persistence using Joblib
 - 🌐 Flask web application
 - 🖥️ Interactive prediction interface
 - 📁 Modular Python package architecture
 - 📜 Logging and error handling
 
----
-
-# 🏛️ Why Hermes?
+## 🏛️ Why Hermes?
 
 In Greek mythology, Hermes is the messenger of the gods.
 
-This project follows the same philosophy: transforming raw educational data into meaningful insights and presenting those insights through a clean and accessible interface.
+The name reflected the original idea behind this project: transforming educational data into predictions and communicating those predictions through a web application.
 
-Rather than simply predicting grades, Hermes aims to demonstrate the complete lifecycle of a machine learning application.
+What began as an attempt to build a complete machine-learning system eventually became something more personal — an early lesson in the difference between building with assistance and developing genuine technical understanding.
 
----
+## 📊 Evaluation Strategy
 
-# 📊 Evaluation Strategy
-
-Hermes evaluates models using multiple complementary metrics:
+The project explored several complementary evaluation metrics:
 
 - Accuracy
 - Mean Absolute Error (MAE)
 - Predictions Within ±1 Grade
-- Cross-Validation
+- Cross-validation
 
-Using several evaluation metrics provides a more reliable assessment than relying on classification accuracy alone, especially for ordered grade categories.
+Using multiple metrics was intended to provide a broader view of model performance, particularly when working with ordered grade categories.
 
----
+## 🛠️ Tech Stack
 
-# 🛠️ Tech Stack
+- **Language:** Python
+- **Web Framework:** Flask
+- **Data Processing:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn
+- **Visualization:** Matplotlib
+- **Model Persistence:** Joblib
+- **Experimentation:** Jupyter Notebook
 
-- Python
-- Flask
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Joblib
-- Jupyter Notebook
-
----
-
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 Hermes/
@@ -94,72 +89,31 @@ Hermes/
 ├── static/
 └── templates/
 ```
+
 ## 🏗️ Architecture
 
-The Hermes architecture is documented in:
+The original architecture documentation is available at:
 
-```text
-docs/architecture.md
----
+`docs/architecture.md`
 
-# 🚀 Running Hermes
+## 🚀 Running Hermes
 
-Clone the repository
+The source code and application structure are retained in this repository for reference and experimentation.
 
-```bash
-git clone <repository-url>
-cd Hermes
-```
+Refer to `requirements.txt` for the project's Python dependencies.
 
-Install dependencies
+## 🧭 What I Learned
 
-```bash
-pip install -r requirements.txt
-```
+Hermes taught me lessons that extended beyond machine learning:
 
-Run the application
+- **Understand what you build.** AI-generated code is not a substitute for understanding the underlying implementation.
+- **Use AI deliberately.** AI assistance can accelerate development, but its output still needs to be questioned, tested, and understood.
+- **Control the scope.** A project's ambition should match the experience and technical understanding available to execute it.
+- **Learn through experimentation.** Failed approaches and incomplete implementations can still provide meaningful technical lessons.
+- **Know when to stop.** Concluding a project and reflecting on what went wrong can be more valuable than endlessly extending it.
 
-```bash
-python app.py
-```
+Hermes did not become what I originally envisioned. That is part of its story, and I am choosing to preserve it that way.
 
-Open your browser:
-
-```text
-http://127.0.0.1:5000
-```
-
----
-
-# 📸 Application
-
-> Screenshots of the home page, prediction page, and result page will be added here.
-
----
-
-# 📈 Current Status
-
-✅ Machine learning pipeline complete
-
-✅ Model evaluation complete
-
-✅ Flask application complete
-
-✅ Interactive prediction system complete
-
-🚧 Portfolio polish and documentation improvements ongoing
-
----
-
-# 🎯 Future Improvements
-
-- Better input validation
-- Improved UI/UX
-- Additional visualizations
-- Deployment to the cloud
-
----
-
-# 📜 License
+## 📜 License
 
 This project is released under the MIT License.
